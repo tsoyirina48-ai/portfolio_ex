@@ -1,0 +1,15 @@
+.active {
+    font-weight: bold;
+    color: blue;
+}
+button {
+    padding: 8px 16px;
+    margin: 10px 5px;
+    background-color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #3730a3;
+}
